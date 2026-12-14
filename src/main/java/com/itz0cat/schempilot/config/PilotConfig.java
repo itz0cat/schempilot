@@ -65,6 +65,10 @@ public class PilotConfig {
         }
     }
 
+    public boolean hasChest() {
+        return hasChest;
+    }
+
     public BlockPos getChestPos() {
         return hasChest ? new BlockPos(chestX, chestY, chestZ) : null;
     }
