@@ -1,0 +1,6 @@
+{
+  "key.category.schempilot.main": "SchemPilot",
+  "key.schempilot.build": "Start / Toggle Schematic Build",
+  "key.schempilot.pause": "Pause / Resume Pilot",
+  "key.schempilot.stop": "Emergency Stop Pilot"
+}

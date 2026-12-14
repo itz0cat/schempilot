@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.itz0cat.schempilot.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "KeyboardInputMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "schempilot",
+  "version": "${version}",
+  "name": "SchemPilot",
+  "description": "Smart layer-by-layer schematic builder and autonomous A* pathfinder for Fabric 1.21.11. Fixes auto-build on load, enforces single-schematic 2x2 chunk validation, and auto-restocks from a material chest.",
+  "authors": [
+    "Itz0Cat"
+  ],
+  "contact": {
+    "homepage": "https://github.com/itz0cat/schempilot",
+    "sources": "https://github.com/itz0cat/schempilot",
+    "issues": "https://github.com/itz0cat/schempilot/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/schempilot/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.itz0cat.schempilot.SchemPilotClient"
+    ]
+  },
+  "mixins": [
+    "schempilot.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
